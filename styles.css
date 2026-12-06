@@ -618,6 +618,48 @@ text-decoration-color: transparent;
   }
 }
 
+/* FAQ Section */
+
+.faq-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  width: 90%;
+  max-width: 75rem;
+  margin: 3rem auto;
+  padding: var(--space-lg);
+}
+
+.faq-section h2 {
+  margin-bottom: 1rem;
+}
+
+.faq-section details {
+  background-color: var(--color-surface);
+  border: 1px solid #d6c6b0;
+  border-radius: 0.5rem;
+  padding: 1.25rem;
+  color: var(--color-text);
+}
+
+.faq-section summary {
+  font-weight: 600;
+}
+
+.faq-section details[open] > summary {
+  margin-bottom: 1rem;
+}
+
+.faq-section details details {
+  margin-top: 1rem;
+  margin-left: 1rem;
+}
+
+.faq-section details p {
+  margin: 0.5rem 0;
+  line-height: 1.6;
+}
+
 .contact-section {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
