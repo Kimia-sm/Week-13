@@ -546,7 +546,7 @@ text-decoration-color: transparent;
 .about-copy {
   display: grid;
   grid-area: about-copy;
-  align-content: start;
+  align-content: center;
   gap: var(--space-sm);
   color: var(--color-text);
 }
